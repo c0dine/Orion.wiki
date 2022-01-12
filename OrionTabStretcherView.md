@@ -9,7 +9,7 @@ class OrionTabStretcherView: NSView, OrionWindowResizeDelegate
 
 ## Inheritance
 
-`NSView`, [`OrionWindowResizeDelegate`](/OrionWindowResizeDelegate)
+`NSView`, [`OrionWindowResizeDelegate`](https://github.com/c0dine/Orion/wiki/OrionWindowResizeDelegate)
 
 ## Properties
 

@@ -8,7 +8,7 @@ class OrionSearchFieldController: NSViewController
 
 ## Inheritance
 
-`NSViewController`, [`OrionSearchFieldDelegate`](/OrionSearchFieldDelegate)
+`NSViewController`, [`OrionSearchFieldDelegate`](https://github.com/c0dine/Orion/wiki/OrionSearchFieldDelegate)
 
 ## Initializers
 

@@ -8,7 +8,7 @@ class OrionTopSitesAPI: NSObject, OrionBaseAPI
 
 ## Inheritance
 
-`NSObject`, [`OrionBaseAPI`](/OrionBaseAPI)
+`NSObject`, [`OrionBaseAPI`](https://github.com/c0dine/Orion/wiki/OrionBaseAPI)
 
 ## Properties
 

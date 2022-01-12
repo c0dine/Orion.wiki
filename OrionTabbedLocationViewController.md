@@ -11,7 +11,7 @@ class OrionTabbedLocationViewController: NSViewController
 
 ## Inheritance
 
-`NSViewController`, [`OrionSearchFieldControllerDelegate`](/OrionSearchFieldControllerDelegate), [`OrionWindowResizeDelegate`](/OrionWindowResizeDelegate), `WKNavigationDelegate`
+`NSViewController`, [`OrionSearchFieldControllerDelegate`](https://github.com/c0dine/Orion/wiki/OrionSearchFieldControllerDelegate), [`OrionWindowResizeDelegate`](https://github.com/c0dine/Orion/wiki/OrionWindowResizeDelegate), `WKNavigationDelegate`
 
 ## Initializers
 

@@ -8,7 +8,7 @@ class OrionExtensionManager: OrionBrowserExtensionDelegate
 
 ## Inheritance
 
-[`OrionBrowserExtensionDelegate`](/OrionBrowserExtensionDelegate)
+[`OrionBrowserExtensionDelegate`](https://github.com/c0dine/Orion/wiki/OrionBrowserExtensionDelegate)
 
 ## Initializers
 

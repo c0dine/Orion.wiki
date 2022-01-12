@@ -9,7 +9,7 @@ class OrionWindowController: NSWindowController, NSWindowDelegate
 
 ## Inheritance
 
-`NSToolbarDelegate`, `NSWindowController`, `NSWindowDelegate`, [`OrionTabbedLocationViewControllerDelegate`](/OrionTabbedLocationViewControllerDelegate), `WKScriptMessageHandler`, `WKUIDelegate`
+`NSToolbarDelegate`, `NSWindowController`, `NSWindowDelegate`, [`OrionTabbedLocationViewControllerDelegate`](https://github.com/c0dine/Orion/wiki/OrionTabbedLocationViewControllerDelegate), `WKScriptMessageHandler`, `WKUIDelegate`
 
 ## Initializers
 
